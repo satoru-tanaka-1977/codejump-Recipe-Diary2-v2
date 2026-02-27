@@ -23,7 +23,7 @@ Flexboxによる2カラムレイアウトと、レスポンシブ対応の理解
 ---
 
 ## 公開URL
-GitHub Pagesで公開予定。
+https://satoru-tanaka-1977.github.io/codejump-Recipe-Diary2-v2/
 
 ---
 
