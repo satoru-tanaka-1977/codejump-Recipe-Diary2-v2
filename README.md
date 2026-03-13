@@ -1,4 +1,4 @@
-# Recipe Diary2
+# Recipe Diary2-v2
 
 CodeJump入門課題「Recipe Diary」のレシピページを再現実装しました。
 Flexboxによる2カラムレイアウトと、レスポンシブ対応の理解を目的としています。
